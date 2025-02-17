@@ -68,20 +68,22 @@
 |LED1 (I<sub>C</sub>)| 10.65 mA| 0.01 mA
 |R2 (I<sub>B</sub>)| 4.30 mA| 0.01 mA
 
-|Test Point| Voltage (Dim LED)| Voltage (Midpoint 1)| Voltage (Midpoint 2)| Voltage (Bright LED)
-|---|---|---|
+|Test Point| Voltage (Dim LED)| Voltage (Midpoint 1)| Voltage (Midpoint 2)| Voltage (Bright LED)|
+|---|---|---|---|---|
 |T2| 4.92 Volts| 4.57 Volts| 2.156 Volts| 2 Volts
 |T3 (V<sub>CE</sub>)| 4.2 Volts| 2.76 Volts| .181 Volts| 0.021 Volts
-|T5 (V<sub>BE</sub>)	.538	.58	.63	.699
-T6	.541	.59	.725	5
-Component	Voltage Across (Dim LED)	Voltage Across (Midpoint 1)	Voltage Across (Midpoint 2)	Voltage Across (Bright LED)
-R1	.076	.41	2.83	3
-LED1	1.72	1.806	1.97	1.978
-R2	.003	0.016	0.095	4.3
-	Current Through (Dim LED)	Current Through (Midpoint 1)	Current Through (Midpoint 2)	Current Through (Bright LED)
-LED1 (IC)	0.30	1.42	10.42	11
-R2 (IB)	0.02	.03	.11	4.3
-Gain (IC/ IB)				
+|T5 (V<sub>BE</sub>)| .538 Volts| .58 Volts| .63 Volts| .699 Volts
+|T6| .541 Volts| .59 Volts| .725 Volts| 5 Volts
+|||||
+|**Component**| **Voltage Across (Dim LED)**| **Voltage Across (Midpoint 1)**| **Voltage Across (Midpoint 2)**| **Voltage Across (Bright LED)**
+|R1| .076 Volts| .41 Volts| 2.83 Volts| 3 Volts
+|LED1| 1.72 Volts| 1.806 Volts| 1.97 Volts| 1.978 Volts
+|R2| .003 Volts| 0.016 Volts| 0.095 Volts| 4.3 Volts
+|||||
+| |**Current Through (Dim LED)**| **Current Through (Midpoint 1)**| **Current Through (Midpoint 2)**| **Current Through (Bright LED)**
+|LED1 (I<sub>C</sub>)| 0.30| 1.42| 10.42| 11
+|R2 (I<sub>B</sub>)| 0.02| .03| .11| 4.3
+|Gain (I<sub>C</sub>/ I<sub>B</sub>)| | ||		
 
 # Discussions
 ### 
