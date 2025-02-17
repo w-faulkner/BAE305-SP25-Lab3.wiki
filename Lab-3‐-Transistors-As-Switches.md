@@ -38,6 +38,9 @@
 |1 K-Ohm| 5%| 990.97 K-Ohm| Yes|
 |2.2 Ohm| 5%| 2.1 Ohm| Yes|
 
+<p align="left">
+<caption> <h6> Table 1. A table showing that the resistors we used or this lab were<br\>acceptable resistances across each resistor.</caption>
+
 |Test Point| Voltage (Switch On)|Voltage (Switch Off)|
 |---|---|---|
 |T2|1.980 Volts|5 Volts
@@ -50,6 +53,9 @@
 |||
 | | **Current Through (Switch On)***| **Current Through (Switch Off)**
 |LED1| 11.11 mA| 0.01 mA|
+
+<p align="left">
+<caption> <h6> Table 1. A table showing that the resistors we used or this lab were<br\>acceptable resistances across each resistor.</caption>
 
 |Test Point| Voltage (Switch On)|Voltage (Switch Off)
 |---|---|---|
@@ -67,6 +73,8 @@
 ||**Current Through (Switch On)**| **Current Through (Switch Off)**
 |LED1 (I<sub>C</sub>)| 10.65 mA| 0.01 mA
 |R2 (I<sub>B</sub>)| 4.30 mA| 0.01 mA
+<p align="left">
+<caption> <h6> Table 1. A table showing that the resistors we used or this lab were<br\>acceptable resistances across each resistor.</caption>
 
 |Test Point| Voltage (Dim LED)| Voltage (Midpoint 1)| Voltage (Midpoint 2)| Voltage (Bright LED)|
 |---|---|---|---|---|
@@ -83,7 +91,26 @@
 | |**Current Through (Dim LED)**| **Current Through (Midpoint 1)**| **Current Through (Midpoint 2)**| **Current Through (Bright LED)**
 |LED1 (I<sub>C</sub>)| 0.30| 1.42| 10.42| 11
 |R2 (I<sub>B</sub>)| 0.02| .03| .11| 4.3
-|Gain (I<sub>C</sub>/ I<sub>B</sub>)| | ||		
+|Gain (I<sub>C</sub>/ I<sub>B</sub>)| | ||
+
+<p align="left">
+<caption> <h6> Table 1. A table showing that the resistors we used or this lab were<br\>acceptable resistances across each resistor.</caption>
+
+|Test Point| Voltage (Slow Motor)| Voltage (Midpoint 1)| Voltage (Midpoint 2)| Voltage (Fast Motor)
+|---|---|---|---|---|
+|T2| 4.88 Volt| 4.89 Volts| |4.83 Volts|
+|T3 (VCE)| 4.08	Volts| 3 Volts|	|0.085 Volts
+|T5 (VBE)| .646	Volts| .655 Volt| |.715 Volts
+|T6| .979 Volts| 1.03 Volts| | 4.997 Volts
+Component	Voltage Across (Slow Motor)	Voltage Across (Midpoint 1)	Voltage Across (Midpoint 2)	Voltage Across (Fast Motor)
+R1	.103	.113		.164
+M1	1.65	2.45		4.73
+R2	0.332	.372		4.8
+	Current Through (Slow Motor)	Current Through (Midpoint 1)	Current Through (Midpoint 2)	Current Through (Fast Motor)
+M1 (IC)	45mA	51 mA		30 mA
+R2 (IB)	.34mA	.39 mA		.2 mA
+Gain (IC/ IB)				
+
 
 # Discussions
 ### 
