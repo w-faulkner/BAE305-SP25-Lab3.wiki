@@ -51,7 +51,7 @@
 | LED1| 1.982 Volts| 0.06 Volts
 | S1| 0 Volts| 3.58 Volts
 |||
-| | **Current Through (Switch On)***| **Current Through (Switch Off)**
+| | **Current Through (Switch On)**| **Current Through (Switch Off)**
 |LED1| 11.11 mA| 0.01 mA|
 
 <p align="left">
@@ -99,20 +99,22 @@
 |Test Point| Voltage (Slow Motor)| Voltage (Midpoint 1)| Voltage (Midpoint 2)| Voltage (Fast Motor)
 |---|---|---|---|---|
 |T2| 4.88 Volt| 4.89 Volts| |4.83 Volts|
-|T3 (VCE)| 4.08	Volts| 3 Volts|	|0.085 Volts
-|T5 (VBE)| .646	Volts| .655 Volt| |.715 Volts
+|T3 (V<sub>CE</sub>)| 4.08 Volts| 3 Volts| |0.085 Volts
+|T5 (V<sub>BE</sub>)| .646 Volts| .655 Volt| |.715 Volts
 |T6| .979 Volts| 1.03 Volts| | 4.997 Volts
-Component	Voltage Across (Slow Motor)	Voltage Across (Midpoint 1)	Voltage Across (Midpoint 2)	Voltage Across (Fast Motor)
-R1	.103	.113		.164
-M1	1.65	2.45		4.73
-R2	0.332	.372		4.8
-	Current Through (Slow Motor)	Current Through (Midpoint 1)	Current Through (Midpoint 2)	Current Through (Fast Motor)
-M1 (IC)	45mA	51 mA		30 mA
-R2 (IB)	.34mA	.39 mA		.2 mA
-Gain (IC/ IB)				
+| | | |
+|**Component**|	**Voltage Across (Slow Motor)**| **Voltage Across (Midpoint 1)**| **Voltage Across (Midpoint 2)**| **Voltage Across (Fast Motor)**
+|R1| .103 Volts| .113 Volts| | .164 Volts
+|M1| 1.65 Volts| 2.45 Volts| | 4.73 Volts
+|R2| 0.332 Volts| .372 Volts| | 4.8 Volts
+| | | |
+| |**Current Through (Slow Motor)**| **Current Through (Midpoint 1)**| **Current Through (Midpoint 2)**| **Current Through (Fast Motor)**
+|M1 (I<sub>C</sub>)| 45mA| 51 mA| | 30 mA
+|R2 (I<sub>B</sub>)| .34mA| .39 mA| | .2 mA
+|Gain (I<sub>C</sub>/ I<sub>B</sub>)| | | |				
 
 
-# Discussions
+## Discussions
 ### 
 
 ## Conclusion 
