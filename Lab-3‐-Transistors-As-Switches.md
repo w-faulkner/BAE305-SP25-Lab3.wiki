@@ -19,7 +19,15 @@
 
 ## Assembly Procedure
 &nbsp;&nbsp;&nbsp;&nbsp;
-
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/IMG_2051.jpg" width="300" height="300"
+alt="Schematic of Circuit 1 Lab 3">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/IMG_2051.jpg" width="300" height="300"
+alt="A picture of a series circuit">
+<figcaption> <h6> Figure 1. The schematic (left) that was used to create our series circuit on a Solder Protoboard (right).</figcaption>
+</figure>
+</p>
 
 ## Test Equipment
 * Fluke 87 V True RMS Multimeter
