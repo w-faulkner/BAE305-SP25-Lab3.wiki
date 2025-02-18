@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; 
 
 ## Materials
-* Resistors with values of 2.2 Ohm, 270 Ohm, and 1 Kilo-Ohm
+* Resistors with values of 2.2 Ohm, 270 Ohm, and 1 K-Ohm
 * An LED
 * A sliding switch
 * An electric motor
