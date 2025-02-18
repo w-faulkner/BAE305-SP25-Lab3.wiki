@@ -6,7 +6,7 @@
 
 ***
 # Summary
-&nbsp;&nbsp;&nbsp;&nbsp; 
+&nbsp;&nbsp;&nbsp;&nbsp; In this lab, we learned about the principles and applications of LEDs, diodes, and bipolar junction transistors. By constructing and testing various circuits, we explored how these components function in different configurations. We examined the properties of diodes, which allow current to flow in one direction while blocking it in the other, and studied LEDs, which emit light when current passes through them. Our focus then shifted to BJTs, particularly the TIP 31C transistor, where we observed its role as a switch and current control device. Through our experiments, we measured voltages and currents at various test points, analyzed data, and compared the performance of circuits involving an LED and a motor. This hands-on approach reinforced our theoretical understanding and highlighted the importance of physical connections and gain characteristics in BJTs. 
 
 ## Materials
 * Resistors with values of 2.2 Ohm, 270 Ohm, and 1 K-Ohm
@@ -25,11 +25,8 @@
 * Fluke 87 V True RMS Multimeter
 * D.C. Power Supply
 ## Test Procedures
-&nbsp;&nbsp;&nbsp;&nbsp; 
+&nbsp;&nbsp;&nbsp;&nbsp; To start this lab, we measured the actual resistance of the resistors. Then, we built the circuit in figure XX and measured the voltages at each test point. To measure the voltage, you must place the multimeter in parallel with the circuit. We took measurements with the switch off and then on. Our data is recorded in table XX. Then, we used Ohm’s Law to calculate the current in the circuit. Circuit two is an LED driven by a transistor as shown in figure XX. Once again, we measured the voltages at each test point by placing the multimeter in parallel with the circuit. We recorded our data in table XX for the switch when it is on and off. Using the data, we used Ohm’s law to measure the current in the LED and R2. In circuit three, we used the transistor to control the LED (figure XX). We measured the voltage at each test point with the multimeter. We measured the voltages at four different LED brightnesses: dim, midpoint 1, midpoint 2, and bright. We adjusted the brightness by increasing or decreasing the resistance in the potentiometer. We recorded the voltages in table XX. Using the recorded data, we then calculated the current at LED 1 and R2. Next, we built circuit 5. In this circuit, we controlled the speed of the motor using a transistor and a potentiometer. We used the potentiometer to adjust the speed of the motor. We first set the motor to a very slow speed and measured the voltage across the test points and components. We recorded the data in table XX. We repeated this for midpoint 1, midpoint 2, and fast motor speed. Using the voltages, we calculated the current through M1 and R2. After we found the currents, we calculated the gain by dividing the current of M1 by the current of R2. 
 
-&nbsp;&nbsp;&nbsp;&nbsp; 
-
-&nbsp;&nbsp;&nbsp;&nbsp; 
 ## Test Results
 <p align="left">
 <caption> <h6> Table 1. A table showing that the resistors we used or this lab were<br\>acceptable resistances across each resistor.</caption>
@@ -121,4 +118,4 @@
 ### 
 
 ## Conclusion 
-&nbsp;&nbsp;&nbsp;&nbsp; 
+&nbsp;&nbsp;&nbsp;&nbsp; In conclusion, we successfully demonstrated the use of diodes, LEDs, and transistors. We looked at bipolar junction transistors (BJT), as essential components in electronic circuits. Through various circuit configurations, we explored the behavior of BJTs in switching applications and current control devices. Our experiments involved constructing and testing circuits that controlled the current running through an LED and a motor using a transistor. By analyzing the results, we observed how the BJT functions in different operating modes, confirming its effectiveness as a switch and current regulator. We measured voltages and currents in different circuit configurations to gain insights on the behavior of the LED and motor under various conditions. Furthermore, the lab showed the importance of understanding the physical connections and gain characteristics of BJTs, as variations in these parameters significantly influence circuit performance. The practical exercises provided a hands-on approach to reinforcing theoretical concepts and enhanced our understanding of semiconductor devices. 
