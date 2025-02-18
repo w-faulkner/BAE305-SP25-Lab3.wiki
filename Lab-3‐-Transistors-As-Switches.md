@@ -155,9 +155,23 @@ alt="A circuit on a breadboard">
 |R2 (I<sub>B</sub>)| .34mA| .39 mA| 3 mA| .2 mA
 |Gain (I<sub>C</sub>/ I<sub>B</sub>)|132.26 | 130.77 |38.33 | 27.91			
 
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/LED%20Current%20Through%20Transistor2.png" width="800" height="700"
+alt="Schematic of Circuit 4 Lab 3">
+<figcaption> <h6> Figure 5. Graphs showing I<sub>B</sub>, I<sub>C</sub>, Gain and V<sub>CE</sub> for various input voltages when controlling LED current with a transistor.</figcaption>
+</figure>
+</p>
 
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/Controlling%20Motor%20Current%20and%20Speed%20with%20Transistor2.png" width="800" height="700"
+alt="Schematic of Circuit 4 Lab 3">
+<figcaption> <h6> Figure 6. Graphs showing I<sub>B</sub>, I<sub>C</sub>, Gain and V<sub>CE</sub> for various input voltages when controlling motor current and speed with a transistor.</figcaption>
+</figure>
+</p>
 ## Discussions
-### 
+
 
 ## Conclusion 
 &nbsp;&nbsp;&nbsp;&nbsp; In conclusion, we successfully demonstrated the use of diodes, LEDs, and transistors. We looked at bipolar junction transistors (BJT), as essential components in electronic circuits. Through various circuit configurations, we explored the behavior of BJTs in switching applications and current control devices. Our experiments involved constructing and testing circuits that controlled the current running through an LED and a motor using a transistor. By analyzing the results, we observed how the BJT functions in different operating modes, confirming its effectiveness as a switch and current regulator. We measured voltages and currents in different circuit configurations to gain insights on the behavior of the LED and motor under various conditions. Furthermore, the lab showed the importance of understanding the physical connections and gain characteristics of BJTs, as variations in these parameters significantly influence circuit performance. The practical exercises provided a hands-on approach to reinforcing theoretical concepts and enhanced our understanding of semiconductor devices. 
