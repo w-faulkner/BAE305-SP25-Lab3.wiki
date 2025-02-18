@@ -24,12 +24,43 @@
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/Lab3%20p1.png" width="300" height="300"
 alt="Schematic of Circuit 1 Lab 3">
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/IMG_2051.jpg" width="300" height="300"
-alt="A picture of a series circuit">
-<figcaption> <h6> Figure 1. The schematic (left) that was used to create our series circuit on a Solder Protoboard (right).</figcaption>
+alt="A circuit on a breadboard">
+<figcaption> <h6> Figure 1. The schematic (left) provided in the lab manual to build our first circuit on a prototyping breadboard (right).</figcaption>
 </figure>
 </p>
 
 ***
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/Lab3%20p2.png" width="300" height="300"
+alt="Schematic of Circuit 2 Lab 3">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/IMG_2052.jpg" width="300" height="300"
+alt="A circuit on a breadboard">
+<figcaption> <h6> Figure 2. The schematic (left) provided in the lab manual to build our second circuit on a prototyping breadboard (right).</figcaption>
+</figure>
+</p>
+
+***
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/Lab3%20p3.png" width="300" height="300"
+alt="Schematic of Circuit 3 Lab 3">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/IMG_2055.jpg" width="300" height="300"
+alt="A circuit on a breadboard">
+<figcaption> <h6> Figure 3. The schematic (left) provided in the lab manual to build our third circuit on a prototyping breadboard (right).</figcaption>
+</figure>
+</p>
+
+***
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/Lab3%20p1.png" width="300" height="300"
+alt="Schematic of Circuit 1 Lab 3">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/IMG_2051.jpg" width="300" height="300"
+alt="A circuit on a breadboard">
+<figcaption> <h6> Figure 1. The schematic (left) provided in the lab manual to build our second circuit on a prototyping breadboard (right).</figcaption>
+</figure>
+</p>
 
 ## Test Equipment
 * Fluke 87 V True RMS Multimeter
