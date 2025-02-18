@@ -52,7 +52,7 @@
 | S1| 0 Volts| 3.58 Volts
 |||
 | | **Current Through (Switch On)**| **Current Through (Switch Off)**
-|LED1| 11.11 mA| 0.01 mA|
+|LED1| 11.14 mA| 0.01 mA|
 
 <p align="left">
 <caption> <h6> Table 1. A table showing that the resistors we used or this lab were<br\>acceptable resistances across each resistor.</caption>
