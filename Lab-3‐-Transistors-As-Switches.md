@@ -19,6 +19,8 @@
 
 ## Assembly Procedure
 &nbsp;&nbsp;&nbsp;&nbsp;
+
+
 ## Test Equipment
 * Fluke 87 V True RMS Multimeter
 * D.C. Power Supply
