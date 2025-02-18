@@ -54,11 +54,11 @@ alt="A circuit on a breadboard">
 ***
 <figure>
 <p align="left">
-<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/Lab3%20p1.png" width="300" height="300"
-alt="Schematic of Circuit 1 Lab 3">
-<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/IMG_2051.jpg" width="300" height="300"
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/Lab3%20p4.png" width="400" height="300"
+alt="Schematic of Circuit 4 Lab 3">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab3/blob/main/IMG_2056.jpg" width="300" height="300"
 alt="A circuit on a breadboard">
-<figcaption> <h6> Figure 1. The schematic (left) provided in the lab manual to build our second circuit on a prototyping breadboard (right).</figcaption>
+<figcaption> <h6> Figure 1. The schematic (left) provided in the lab manual to build our fourth circuit on a prototyping breadboard (right).</figcaption>
 </figure>
 </p>
 
