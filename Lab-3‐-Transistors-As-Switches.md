@@ -169,7 +169,7 @@ alt="Graphs showing I<sub>B</sub>, I<sub>C</sub>, Gain and V<sub>CE</sub> for va
 alt="Graphs showing I<sub>B</sub>, I<sub>C</sub>, Gain and V<sub>CE</sub> for various input voltages when controlling motor current and speed with a transistor">
 <figcaption> <h6> Figure 6. Graphs showing I<sub>B</sub>, I<sub>C</sub>, Gain and V<sub>CE</sub> for various input voltages when controlling motor current and speed with a transistor.</figcaption>
 </figure>
-</p>\
+</p>
 
 ## Discussions
 ### Circuit 1
